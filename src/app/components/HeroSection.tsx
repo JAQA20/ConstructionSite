@@ -64,6 +64,13 @@ export function HeroSection() {
             <button className="px-8 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-lg border border-white/10 hover:border-white/20 transition-all duration-300 backdrop-blur-sm">
               Ver Servicios
             </button>
+
+            <a
+              href="/SecondDesing.html"
+              className="px-8 py-4 bg-transparent hover:bg-amber-500/10 text-amber-400 font-semibold rounded-lg border border-amber-400/40 hover:border-amber-400 transition-all duration-300 text-center"
+            >
+              Ver segundo diseño
+            </a>
           </motion.div>
         </motion.div>
 

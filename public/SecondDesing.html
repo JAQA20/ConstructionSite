@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Constructora & Servicios Eléctricos Premium</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      * { font-family: "Inter", sans-serif; }
+      html { scroll-behavior: smooth; }
+      body { background: #f8f9fb; color: #111827; }
+      .glass { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.72); }
+      .hero-overlay {
+        background: linear-gradient(
+          to right,
+          rgba(10, 10, 10, 0.85),
+          rgba(10, 10, 10, 0.55),
+          rgba(10, 10, 10, 0.35)
+        );
+      }
+      .section-padding { padding-top: 7rem; padding-bottom: 7rem; }
+      .card-hover { transition: all 0.35s ease; }
+      .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08); }
+      .btn-main { transition: all 0.3s ease; }
+      .btn-main:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(234, 179, 8, 0.25); }
+      .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.9s cubic-bezier(0.2, 0.6, 0.2, 1); }
+      .fade-up.show { opacity: 1; transform: translateY(0); }
+      .grid-image { overflow: hidden; }
+      .grid-image img { transition: transform 0.6s ease; }
+      .grid-image:hover img { transform: scale(1.05); }
+    </style>
+  </head>
+  <body>
+    <header class="fixed top-0 left-0 w-full z-50 border-b border-white/10">
+      <div class="glass">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex items-center justify-between h-20">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-yellow-500 flex items-center justify-center shadow-lg shadow-yellow-500/20">
+                <i data-lucide="bolt" class="w-5 h-5 text-black"></i>
+              </div>
+              <div>
+                <h1 class="font-bold text-lg tracking-tight">Felipe Constructora</h1>
+                <p class="text-xs text-gray-500 -mt-1">Construcción & Electricidad</p>
+              </div>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-10 text-sm font-medium text-gray-700">
+              <a href="#servicios" class="hover:text-black transition">Servicios</a>
+              <a href="#proyectos" class="hover:text-black transition">Proyectos</a>
+              <a href="#proceso" class="hover:text-black transition">Proceso</a>
+              <a href="#testimonios" class="hover:text-black transition">Testimonios</a>
+            </nav>
+
+            <a href="#contacto" class="btn-main bg-yellow-500 hover:bg-yellow-400 text-black font-semibold px-5 py-3 rounded-xl">
+              Solicitar cotización
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1920&auto=format&fit=crop" class="w-full h-full object-cover" alt="" />
+        <div class="hero-overlay absolute inset-0"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 w-full">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/10 text-white px-4 py-2 rounded-full backdrop-blur-md mb-8">
+            <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
+            <span class="text-sm font-medium">Construcción premium & servicios eléctricos profesionales</span>
+          </div>
+
+          <h1 class="text-white text-5xl md:text-7xl font-black leading-tight tracking-tight">
+            Soluciones de construcción <span class="text-yellow-400">limpias, modernas y confiables.</span>
+          </h1>
+
+          <p class="text-gray-300 text-lg md:text-xl mt-8 leading-relaxed max-w-2xl">
+            Instalaciones eléctricas, remodelaciones y servicios de construcción ejecutados con altos estándares, atención profesional y acabados de calidad para hogares y negocios.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mt-10">
+            <a href="#contacto" class="btn-main bg-yellow-500 hover:bg-yellow-400 text-black font-semibold px-7 py-4 rounded-2xl text-center">
+              Solicitar cotización
+            </a>
+
+            <a href="#servicios" class="border border-white/20 hover:border-white/40 text-white px-7 py-4 rounded-2xl text-center transition">
+              Ver servicios
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 mt-16 max-w-xl">
+            <div><h3 class="text-3xl font-bold text-white">+8</h3><p class="text-gray-400 text-sm mt-1">Años de experiencia</p></div>
+            <div><h3 class="text-3xl font-bold text-white">100%</h3><p class="text-gray-400 text-sm mt-1">Trabajo profesional</p></div>
+            <div><h3 class="text-3xl font-bold text-white">Premium</h3><p class="text-gray-400 text-sm mt-1">Acabados y ejecución</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section-padding">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center max-w-3xl mx-auto fade-up">
+          <p class="text-yellow-600 font-semibold tracking-wider uppercase text-sm">Servicios</p>
+          <h2 class="text-4xl md:text-5xl font-black mt-4 tracking-tight">Soluciones completas para hogares y negocios</h2>
+          <p class="text-gray-600 text-lg mt-6 leading-relaxed">Desde instalaciones eléctricas hasta remodelaciones y acabados, cada proyecto se ejecuta con organización, herramientas modernas y atención profesional.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8 mt-20">
+          <div class="card-hover fade-up bg-white border border-gray-100 rounded-3xl p-8 shadow-sm">
+            <div class="w-14 h-14 rounded-2xl bg-yellow-100 flex items-center justify-center"><i data-lucide="zap" class="w-7 h-7 text-yellow-600"></i></div>
+            <h3 class="text-2xl font-bold mt-8">Instalaciones eléctricas</h3>
+            <p class="text-gray-600 mt-4 leading-relaxed">Sistemas eléctricos seguros, modernos y organizados para proyectos residenciales y comerciales.</p>
+          </div>
+
+          <div class="card-hover fade-up bg-white border border-gray-100 rounded-3xl p-8 shadow-sm">
+            <div class="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center"><i data-lucide="hammer" class="w-7 h-7 text-blue-700"></i></div>
+            <h3 class="text-2xl font-bold mt-8">Remodelaciones</h3>
+            <p class="text-gray-600 mt-4 leading-relaxed">Transformación de espacios con acabados limpios, funcionales y visualmente modernos.</p>
+          </div>
+
+          <div class="card-hover fade-up bg-white border border-gray-100 rounded-3xl p-8 shadow-sm">
+            <div class="w-14 h-14 rounded-2xl bg-gray-100 flex items-center justify-center"><i data-lucide="building-2" class="w-7 h-7 text-gray-700"></i></div>
+            <h3 class="text-2xl font-bold mt-8">Construcción general</h3>
+            <p class="text-gray-600 mt-4 leading-relaxed">Obra gris, mantenimiento y ejecución técnica con altos estándares de calidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          <div class="fade-up">
+            <p class="text-yellow-600 font-semibold uppercase tracking-wider text-sm">¿Por qué elegirnos?</p>
+            <h2 class="text-4xl md:text-5xl font-black mt-5 tracking-tight">Trabajo profesional, organizado y bien ejecutado.</h2>
+            <p class="text-gray-600 text-lg mt-6 leading-relaxed">Cada proyecto se desarrolla con enfoque técnico, comunicación clara y atención al detalle. Nuestro objetivo es ofrecer resultados confiables y acabados premium.</p>
+          </div>
+
+          <div class="fade-up">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop" class="rounded-[32px] shadow-2xl object-cover h-[700px] w-full" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-gray-200 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h3 class="font-black text-xl tracking-tight">NEXA BUILD</h3>
+            <p class="text-gray-500 mt-2">Construcción & servicios eléctricos premium.</p>
+          </div>
+          <div class="flex gap-8 text-sm text-gray-500">
+            <a href="#" class="hover:text-black transition">Servicios</a>
+            <a href="#" class="hover:text-black transition">Proyectos</a>
+            <a href="#" class="hover:text-black transition">Contacto</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add("show");
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll(".fade-up").forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>

@@ -23,7 +23,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: "/constructionsite/",
+  base: "/ConstructionSite/",
   resolve: {
     alias: {
       // Alias @ to the src directory
